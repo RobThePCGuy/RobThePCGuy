@@ -4,9 +4,9 @@
 
 # Kaizen Suite
 
-### Three tools. One taste.
+### Novel editing tools for fiction writers
 
-A writer's revision suite that turns scattered material into a coherent manuscript, then reads it back while learning how you write.
+Your book might live in loose scenes, competing drafts, or a manuscript you've read too many times. Kaizen Suite gives you a place to gather the pieces, revise the draft, and read it with fresh attention.
 
 *Weaver &rarr; Rewriter &rarr; Reader. For fiction writers with messy drafts.*
 
@@ -16,7 +16,7 @@ A writer's revision suite that turns scattered material into a coherent manuscri
 
 <img width="1163" height="1055" alt="Kaizen R/W reading a manuscript" src="https://github.com/user-attachments/assets/ee978d2d-2df7-490a-a6f8-9d2a99fd26eb" />
 
-<div align="center"><em>Kaizen R/W, the last station: the reading room where a draft becomes finishable.</em></div>
+<div align="center"><em>The earlier Kaizen R/W, which became Kaizen Reader.</em></div>
 
 ---
 
@@ -36,35 +36,35 @@ So I built the bench I needed, and then I built the two stations in front of it.
 
 </div>
 
-Your teaching can travel with the book. Each app keeps its own copy, and Pro puts that teaching to work in Rewriter.
+Start with the work your draft needs today. You can carry a Word file from Weaver into Rewriter or Reader.
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-#### Weaver *(Kw)*
+#### [Kaizen Weaver](https://kaizenrw.com/weaver)
 
-**Find the manuscript in the mess.** Weaver takes the pile and works the loose threads into a weave. Variants of a scene lie side by side so you can pick your line, and what you keep it remembers.
+**Organize and compare novel drafts.** Bring the loose chapters, notes, and competing files. Weaver shows how the manuscript changed down to the sentence so you can decide which draft to carry forward.
 
-*Free: the complete app on your device, with Google Drive backup. Hosted Reads begin with Pro; you can also use your own Gemini key once you sign in.*
-
-</td>
-<td width="33%" valign="top">
-
-#### Rewriter *(Kr)*
-
-**Close the seams.** Rewriter reads the whole book and mends what you ask. Each change is checked, recorded, and undoable. Pro puts your teaching to work.
-
-*Free: 20 Reads and 3 Writes a month.*
+*Free in your browser. Try it with the sample novel or bring your own files.*
 
 </td>
 <td width="33%" valign="top">
 
-#### Reader *(R.)*
+#### [Kaizen Rewriter](https://kaizenrw.com/rewriter)
 
-**Read it the way an editor would.** Reader reads your manuscript closely and leaves a mark wherever something is worth a second look. You tell it what you meant, and the next chapter comes back quieter.
+**Revise a complete manuscript.** Rewriter reads the whole book and helps trace what doesn't add up across chapters. Ask for a change and see the words it replaced. Undo any change individually.
 
-*Free: 10 Chapter Reads, 40 Passage Reads, 20 Writes a month.*
+*Start with the free monthly allowance.*
+
+</td>
+<td width="33%" valign="top">
+
+#### [Kaizen Reader](https://kaizenrw.com/reader)
+
+**Get manuscript feedback tied to passages.** Read a chapter or ask about one passage. Linnea shows the words behind her notes so you can decide what needs a change.
+
+*Start with the free monthly allowance.*
 
 </td>
 </tr>
@@ -74,62 +74,23 @@ Your teaching can travel with the book. Each app keeps its own copy, and Pro put
 
 ## What carries between them
 
-Plenty of tools will rewrite a sentence. Few remember why you kept one line and cut the next. Kaizen keeps that judgment with the book: sources, decisions, teaching, and the history of what changed. Complete archives and handoffs carry the record between apps. With Pro, your teaching travels into Rewriter and on to Reader. That memory is the spine of the thing.
+Weaver downloads your draft as Word or Markdown. Reader and Rewriter keep your decisions and the history of your edits with the book. The [Suite Guide](https://kaizenrw.com/suite-guide#memory) explains what travels when you move a manuscript.
+
+If your research is spread across dated notes and documents, [Kaizen Events](https://ke.kaizenrw.com/) pulls those dates onto one timeline and links each entry back to its sentence.
+
+For a place to start with your own files, see [how to merge multiple drafts of a novel](https://kaizenrw.com/guides/merge-novel-drafts) or [how to revise a novel after the first draft](https://kaizenrw.com/guides/revise-a-novel).
 
 ---
 
 ## Pricing
 
-<table>
-<tr>
-<th align="left" width="20%">Plan</th>
-<th align="left" width="15%">Price</th>
-<th align="left">What you get</th>
-</tr>
-<tr>
-<td><strong>Free</strong></td>
-<td>$0 per app</td>
-<td>A monthly hosted allowance in Reader and Rewriter, no key needed. The complete local Weaver, with free Google Drive backup. Complete archives in every app.</td>
-</tr>
-<tr>
-<td><strong>Pro</strong></td>
-<td>$20/mo</td>
-<td>The full Pro allowance on the one app you pick. Unused paid allowance rolls over while you stay subscribed.</td>
-</tr>
-<tr>
-<td><strong>Suite Pro</strong></td>
-<td>$30/mo</td>
-<td>Pro across all three apps under one subscription. Each app keeps its full Pro allowance. Half the cost of three separate Pros.</td>
-</tr>
-<tr>
-<td><strong>BYOK</strong></td>
-<td>Free, any plan</td>
-<td>Your provider bills you and your Kaizen allowance stays untouched. Weaver keeps your Gemini key in your browser; Reader and Rewriter encrypt and store your key on the server. Rewriter also supports your Claude or ChatGPT subscription through Linnea's helper on your computer.</td>
-</tr>
-</table>
-
-Reader and Rewriter keep your books privately in your Kaizen account, available wherever you sign in on every plan. Their Google Drive backups happen when you ask. Weaver keeps its Books in this browser, with free optional automatic backup to your own Drive.
-
-<details>
-<summary><strong>Monthly allowances, by app</strong></summary>
-
-<br />
-
-| App | Free | Pro *(and Suite Pro)* |
-| --- | --- | --- |
-| **Weaver** | Complete local app; 0 hosted Reads | 300 hosted Reads |
-| **Rewriter** | 20 Reads, 3 Writes | 100 Reads, 30 Writes |
-| **Reader** | 10 Chapter Reads, 40 Passage Reads, 20 Writes | 200 Chapter Reads, 500 Passage Reads or Writes (shared pool), 10 Full Reads |
-
-Hosted allowances renew by calendar month. Unused paid allowance rolls over while you stay subscribed. Rewriter also limits hosted attempts at mends, voice passes, and reconciliations to 10 on Free or 100 on Pro in any 24 hours. Bringing a book in and downloading its archive use no hosted allowance. See [current pricing](https://kaizenrw.com/pricing) for the complete terms.
-
-</details>
+Weaver is free. Reader and Rewriter each have a free monthly allowance, with paid plans for longer or more frequent work. The [pricing page](https://kaizenrw.com/pricing) lists the current plans and allowances.
 
 ---
 
 ## Your book stays yours
 
-Reader and Rewriter keep your manuscripts, saved drafts, history, teaching, and complete replies privately under your Kaizen account on Kaizen's Cloudflare storage. Weaver keeps its Books in your browser unless you export them, turn on Drive backup, send a Book to another app, or ask for a provider Read.
+Reader and Rewriter keep your manuscripts, saved drafts, history, teaching, and complete replies privately under your Kaizen account on Kaizen's Cloudflare storage. Weaver keeps its books in your browser and lets you download the draft as Word or Markdown.
 
 When you ask Linnea to read or write, the passage or book and the context the request needs go to the provider. Reader saves the exact request with your book; Rewriter saves your request and the input of each checked step. Both keep the complete reply so finished work can be recovered without asking again. Provider retention and training terms depend on the connection you choose; your own key follows your provider account's terms.
 
@@ -149,7 +110,7 @@ Wherever your draft actually is. Weaver for a pile of fragments, Rewriter for a 
 <details>
 <summary><strong>How does it learn?</strong></summary>
 
-Through your teaching and the record of what you keep, cut, and explain. Weaver keeps that record in your browser; Reader and Rewriter keep it with your account's book. Archives and handoffs carry it between apps, and Pro puts your teaching to work in Rewriter.
+Reader and Rewriter keep your teaching with the book in your account. Explain why a choice matters and keep that note with the manuscript for later work.
 
 </details>
 
@@ -163,7 +124,7 @@ Only the named hosted work pauses. Your books, earlier replies, writing, and exp
 <details>
 <summary><strong>What if I cancel Pro mid-month?</strong></summary>
 
-Pro stays with you to the end of the billing period, then settles back to Free. Reader and Rewriter books stay in your account, readable and ready to download. Weaver's local Books and Archive stay in your browser. In Rewriter, your teaching stays kept and returns to work with Pro.
+Pro stays with you to the end of the billing period, then settles back to Free. Reader and Rewriter books stay in your account, readable and ready to download. In Rewriter, your teaching stays kept and returns to work with Pro.
 
 </details>
 
@@ -178,9 +139,9 @@ Reader and Rewriter store your book privately under your Kaizen account; Weaver 
 
 <div align="center">
 
-### Built in the open, one week at a time.
+### Notes from the Workshop
 
-I write down what changed in the suite every Sunday, over in the [workshop](https://kaizenrw.com/workshop). The name on the door means small acts, compounding. It is the only way I know how to build.
+I write about what changed in the suite in the [Workshop](https://kaizenrw.com/workshop). The name on the door means small acts, compounding. It is the only way I know how to build.
 
 [**Start with Kaizen &rarr;**](https://kaizenrw.com)
 
